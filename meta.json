@@ -1,0 +1,43 @@
+{
+ "id": "w128",
+ "repo": "horinji-gire",
+ "repository": "https://github.com/boku-kai/horinji-gire",
+ "title": "法輪寺切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1141978",
+   "title": "友鏡",
+   "year": 1941,
+   "source": "https://dl.ndl.go.jp/pid/1141978",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1141978/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1141978/images/010.jpg",
+     "thumb": "ndl/1141978/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1141978/R0000010",
+     "width": 3566,
+     "height": 2768,
+     "rect": [
+      410,
+      536,
+      1330,
+      1890
+     ]
+    }
+   ]
+  }
+ ]
+}
